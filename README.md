@@ -1,205 +1,142 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=240&section=header&text=Hi,%20I'm%20Swastik%20Giri&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Full-Stack%20Engineer%20%C2%B7%20React%20Native%20%C2%B7%20Cloud%20Native&descAlignY=62&descSize=18" width="100%" />
-</div>
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=220&section=header&text=Swastik%20Ranjan&fontSize=62&fontColor=58a6ff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%C2%B7%20Full-Stack%20JavaScript&descAlignY=62&descSize=20&descColor=c9d1d9" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Senior+Full-Stack+Engineer;React+Native+Mobile+Architect;Built+NIPUN+Odisha+%E2%80%94+1+Lakh%2B+Users;Cloud-Native+%C2%B7+Automation+%C2%B7+Clean+Architecture" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&lines=4%2B+years+building+web+and+mobile+products;React+%C2%B7+React+Native+%C2%B7+Node.js+%C2%B7+MongoDB;Built+NIPUN+Odisha+%E2%80%94+1+Lakh%2B+users;Performance+%C2%B7+Automation+%C2%B7+Production+Support" alt="Typing SVG" />
 
 </div>
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/swastik-ranjan-giri-5b785a1a0)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://swastikgiri.vercel.app/)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/swastikkk77)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:swastikranjan4@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-58A6FF?style=flat-square&logo=linkedin&logoColor=0D1117)](https://linkedin.com/in/swastik-ranjan-giri-5b785a1a0)
+[![Portfolio](https://img.shields.io/badge/Portfolio-58A6FF?style=flat-square&logo=vercel&logoColor=0D1117)](https://swastikgiri.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-58A6FF?style=flat-square&logo=gmail&logoColor=0D1117)](mailto:swastikranjan4@gmail.com)
+[![X](https://img.shields.io/badge/X-58A6FF?style=flat-square&logo=x&logoColor=0D1117)](https://twitter.com/swastikkk77)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About
 
 ```js
-const swastik = {
-  role: "Senior Full-Stack Engineer",
-  specialties: ["React Native", "Node.js Microservices", "Cloud & DevOps", "Automation"],
-  mission: "Build software that scales and creates real-world impact",
-  proudestWork: "NIPUN Odisha Support System, crossed 1 lakh+ users",
-  currentlyOpenTo: ["Senior engineering roles", "Freelance & contract work", "Open-source collaboration"],
+const developer = {
+  name: "Swastik Ranjan",
+  role: "Software Developer",
+  experience: "4+ years",
+  specialization: "Full-Stack JavaScript",
+  stack: ["React", "React Native", "Node.js", "Express", "MongoDB"],
+  focus: ["Responsive UI/UX", "REST APIs", "Query optimization", "Production support"],
+  openTo: ["Full-stack roles", "React / React Native roles", "Remote international work"],
 };
 ```
 
-I build **high-performance mobile and web applications** with a focus on clean architecture, offline-first design, and systems that hold up under real load. I care most about the gap between a prototype and a product that thousands of real people depend on every day.
+I'm a software developer with 4+ years of experience building full-stack JavaScript applications, from responsive web interfaces to mobile apps and the APIs and databases behind them. I focus on code that performs well in production and holds up once real users depend on it.
 
 ---
 
-## 🏆 Key Achievements
+## Experience Highlights
 
-| Achievement | Impact |
-|:--|:--|
-| 🏫 **NIPUN Odisha Support System** | Crossed **1 Lakh+ users** on an educational platform with real-time socket updates |
-| ⚡ **Concurrency at scale** | Supported **50,000+ concurrent users** on Node.js microservices |
-| ⚙️ **Enterprise Automation Engine** | Reduced operational overhead by **40+ hours/week** |
-| 📱 **Offline-first mobile architecture** | React Native apps with native module integrations |
-| ☁️ **Cloud-native delivery** | AWS, Docker, Kubernetes, Terraform, and CI/CD pipelines |
+- **Built NIPUN Odisha Support System**, an educational platform that has crossed **1 lakh+ users**, with real-time updates and an offline-capable React Native client.
+- **Designed and ran a web automation engine** with Puppeteer and Node.js that reduced manual operational work by **40+ hours per week**.
+- **Delivered full-stack features end to end:** UI, REST APIs, authentication and authorization, and MongoDB data models.
+- **Improved application performance** through query optimization and production support.
+- <!-- Add: current role, company, and dates -->
 
 ---
 
-## 🧭 What I Do
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-
-### 🌐 Web & Backend
-- Full-stack apps with **React / Next.js**
-- **Node.js microservices** and REST/WebSocket APIs
-- Data modeling across **PostgreSQL, MongoDB, Redis, Elasticsearch**
-
-</td>
-    <td width="33%" valign="top">
-
-### 📱 Mobile
-- **React Native / Expo** apps built for poor connectivity
-- **Offline-first** sync and local data storage
-- Native module integration when the JS layer isn't enough
-
-</td>
-    <td width="33%" valign="top">
-
-### ☁️ Cloud & Automation
-- **AWS** (EC2, S3, Lambda), **Docker**, **Kubernetes**
-- **Terraform** and CI/CD pipelines
-- Browser automation with **Playwright** and **Puppeteer**
-
-</td>
-  </tr>
-</table>
-
----
-
-## 🌟 Featured Projects
-
-### 🏫 NIPUN Odisha Support System
-
-> An educational support platform built for scale and for users who don't always have a stable connection.
-
-**Stack:** Node.js Microservices · React Native · WebSockets
-
-- Crossed **1 Lakh+ users**
-- Handles **50,000+ concurrent users**
-- Real-time updates pushed over sockets
-- **Offline-first** mobile client that keeps working without a connection and syncs when it's back
-- <!-- Add: live link / case study / screenshot -->
-
-### ⚙️ Enterprise Automation Engine
-
-> Replaced repetitive manual operations with automated, parallel data extraction and workflows.
-
-**Stack:** Playwright · Puppeteer · Node.js Worker Threads
-
-- Saves **40+ hours/week** of operational work
-- Large-scale data extraction using **worker threads** for parallel processing
-- <!-- Add: repo link / architecture notes -->
-
----
-
-## 🧠 How I Work
-
-- **Architecture first.** I design the boundaries (services, data, offline behavior) before writing screens or endpoints.
-- **Scale is a requirement, not an afterthought.** Concurrency, caching, and real-time paths get planned early.
-- **Offline is a feature.** Mobile apps should keep working when the network doesn't.
-- **Automate the repetitive.** If a process is done by hand every week, it's a candidate for a script or a workflow.
-- **Ship, measure, improve.** Real usage data decides what gets optimized next.
-
----
-
-## 🧰 Tech Stack
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=js,ts,java,html,css" />
+## Skills
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,framer" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,redux" />
 
-**Mobile**
+**Backend**
 
-<img src="https://skillicons.dev/icons?i=expo" />
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
 
-**Backend & Databases**
+**Database**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,redis,firebase,elasticsearch" />
+<img src="https://skillicons.dev/icons?i=mongodb" />
 
-**Cloud, DevOps & Automation**
+**Tools & Other**
 
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,nginx,git,github,playwright,puppeteer" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,puppeteer" />
+
+Also: React Native & mobile application development · REST APIs · Authentication & authorization · API integration · Responsive UI/UX · Database design · Query optimization · Deployment & production support · Application performance optimization · Web automation
 
 ---
 
-## 📊 GitHub Stats
+## Featured Projects
+
+### NIPUN Odisha Support System
+An educational support platform for students and staff across Odisha.
+
+- **Scale:** 1 lakh+ users, with 50,000+ concurrent users at peak <!-- confirm the concurrency figure -->
+- **Features:** real-time updates over WebSockets, offline-capable React Native mobile client
+- **Stack:** Node.js microservices · React Native · WebSockets
+- <!-- Add: live link, screenshots, or case study -->
+
+### Enterprise Automation Engine
+A large-scale data extraction and workflow automation tool.
+
+- **Impact:** reduced operational overhead by 40+ hours per week
+- **Stack:** Puppeteer · Playwright · Node.js · Worker Threads
+- <!-- Add: repository link -->
+
+### <!-- Project 3: name -->
+<!-- One-line description · Stack · Link -->
+
+---
+
+## Currently
+
+- 🔭 Exploring: <!-- a technology you are learning now -->
+- 🌱 Improving: <!-- a skill or area you are developing -->
+- 🤝 Looking for: Full-stack, React, or React Native roles, including remote international opportunities
+
+---
+
+## GitHub Stats
 
 <div align="center">
 
-<img height="180" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=swastik098&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="180" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swastik098&layout=compact&langs_count=8&hide=css,shell&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=swastik098&theme=tokyonight&hide_border=true" />
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=swastik098&show_icons=true&theme=react&hide_border=true&include_all_commits=true&count_private=true" />
+    </td>
+    <td align="center" width="50%">
+      <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swastik098&layout=compact&langs_count=8&hide=css,shell&theme=react&hide_border=true" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=swastik098&theme=react&hide_border=true&background=0D1117" />
+    </td>
+  </tr>
+</table>
 
 </div>
 
+<!-- If the cards above do not load, host your own copy (see the implementation guide) and replace the domain with yours. -->
+
 ---
 
-## 🏷️ Achievements & Badges
+## Contact
 
 <div align="center">
 
-![1 Lakh Users](https://img.shields.io/badge/NIPUN-1_Lakh%2B_Users-2EA043?style=for-the-badge)
-![50K Concurrent](https://img.shields.io/badge/Scale-50K%2B_Concurrent-58A6FF?style=for-the-badge)
-![40h Saved](https://img.shields.io/badge/Automation-40%2B_hrs%2Fweek_saved-F78166?style=for-the-badge)
-![Offline First](https://img.shields.io/badge/Mobile-Offline_First-8957E5?style=for-the-badge)
-![AWS](https://img.shields.io/badge/Cloud-AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Containers-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Orchestration-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+[![Email me](https://img.shields.io/badge/Email-swastikranjan4%40gmail.com-58A6FF?style=flat-square&logo=gmail&logoColor=0D1117)](mailto:swastikranjan4@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-58A6FF?style=flat-square&logo=linkedin&logoColor=0D1117)](https://linkedin.com/in/swastik-ranjan-giri-5b785a1a0)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-58A6FF?style=flat-square&logo=vercel&logoColor=0D1117)](https://swastikgiri.vercel.app/)
 
-</div>
-
----
-
-## ✍️ Writing & Talks
-
-<!-- Add 2–4 of your best posts, case studies, or talks. Example format:
-- [Title of post](https://link) — one-line summary
--->
-
----
-
-## 🔭 Currently
-
-- 🔨 Building: <!-- what you're working on now -->
-- 🌱 Learning: <!-- a technology you're exploring -->
-- 💬 Ask me about: React Native architecture, offline-first sync, scaling Node.js microservices, browser automation at scale
-
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-Open to senior engineering roles, freelance projects, and collaboration on interesting problems.
-
-[![Email me](https://img.shields.io/badge/Email_me-swastikranjan4%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:swastikranjan4@gmail.com)
-[![Portfolio](https://img.shields.io/badge/View_Portfolio-swastikgiri.vercel.app-0F172A?style=flat-square&logo=vercel&logoColor=white)](https://swastikgiri.vercel.app/)
-
-<img src="https://komarev.com/ghpvc/?username=swastik098&label=Profile%20views&color=58A6FF&style=flat-square" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=swastik098&label=Profile%20views&color=0d1117&style=flat-square" alt="Profile views" />
 
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=110&section=footer" width="100%" />
+
 </div>
