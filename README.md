@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Senior+Full-Stack+Engineer;React+Native+Mobile+Architect;From+zero+to+50%2C000%2B+concurrent+users;Cloud-Native+%C2%B7+Automation+%C2%B7+Clean+Architecture" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=800&lines=Senior+Full-Stack+Engineer;React+Native+Mobile+Architect;Built+NIPUN+Odisha+%E2%80%94+1+Lakh%2B+Users;Cloud-Native+%C2%B7+Automation+%C2%B7+Clean+Architecture" alt="Typing SVG" />
 
 </div>
 
@@ -26,20 +26,21 @@ const swastik = {
   role: "Senior Full-Stack Engineer",
   specialties: ["React Native", "Node.js Microservices", "Cloud & DevOps", "Automation"],
   mission: "Build software that scales and creates real-world impact",
-  scale: "From zero to 50,000+ concurrent users",
+  proudestWork: "NIPUN Odisha Support System, crossed 1 lakh+ users",
   currentlyOpenTo: ["Senior engineering roles", "Freelance & contract work", "Open-source collaboration"],
 };
 ```
 
-I build **high-performance mobile and web applications** with a focus on clean architecture, offline-first design, and systems that hold up under real load. I care most about the gap between a prototype and a product that works for thousands of real users.
+I build **high-performance mobile and web applications** with a focus on clean architecture, offline-first design, and systems that hold up under real load. I care most about the gap between a prototype and a product that thousands of real people depend on every day.
 
 ---
 
-## 🏆 Highlights
+## 🏆 Key Achievements
 
 | Achievement | Impact |
 |:--|:--|
-| 🏫 **NIPUN Odisha Support System** | Educational platform serving **50,000+ concurrent users** with real-time socket updates |
+| 🏫 **NIPUN Odisha Support System** | Crossed **1 Lakh+ users** on an educational platform with real-time socket updates |
+| ⚡ **Concurrency at scale** | Supported **50,000+ concurrent users** on Node.js microservices |
 | ⚙️ **Enterprise Automation Engine** | Reduced operational overhead by **40+ hours/week** |
 | 📱 **Offline-first mobile architecture** | React Native apps with native module integrations |
 | ☁️ **Cloud-native delivery** | AWS, Docker, Kubernetes, Terraform, and CI/CD pipelines |
@@ -87,7 +88,8 @@ I build **high-performance mobile and web applications** with a focus on clean a
 
 **Stack:** Node.js Microservices · React Native · WebSockets
 
-- Serves **50,000+ concurrent users**
+- Crossed **1 Lakh+ users**
+- Handles **50,000+ concurrent users**
 - Real-time updates pushed over sockets
 - **Offline-first** mobile client that keeps working without a connection and syncs when it's back
 - <!-- Add: live link / case study / screenshot -->
@@ -149,26 +151,22 @@ I build **high-performance mobile and web applications** with a focus on clean a
 
 <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=swastik098&theme=tokyonight&hide_border=true" />
 
-<br/><br/>
-
-<img alt="Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=swastik098&theme=tokyo-night&hide_border=true" />
-
-<br/><br/>
-
-<img alt="Trophies" src="https://github-profile-trophy.vercel.app/?username=swastik098&theme=tokyonight&no-frame=true&column=7" />
-
 </div>
 
 ---
 
-## 🛰️ Contribution Graph
+## 🏷️ Achievements & Badges
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/swastik098/swastik098/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/swastik098/swastik098/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/swastik098/swastik098/output/github-contribution-grid-snake.svg" />
-  </picture>
+
+![1 Lakh Users](https://img.shields.io/badge/NIPUN-1_Lakh%2B_Users-2EA043?style=for-the-badge)
+![50K Concurrent](https://img.shields.io/badge/Scale-50K%2B_Concurrent-58A6FF?style=for-the-badge)
+![40h Saved](https://img.shields.io/badge/Automation-40%2B_hrs%2Fweek_saved-F78166?style=for-the-badge)
+![Offline First](https://img.shields.io/badge/Mobile-Offline_First-8957E5?style=for-the-badge)
+![AWS](https://img.shields.io/badge/Cloud-AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Containers-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Orchestration-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+
 </div>
 
 ---
