@@ -26,22 +26,95 @@ const developer = {
   experience: "4+ years",
   specialization: "Full-Stack JavaScript",
   stack: ["React", "React Native", "Node.js", "Express", "MongoDB"],
-  focus: ["Responsive UI/UX", "REST APIs", "Query optimization", "Production support"],
+  proudestWork: "NIPUN Odisha Support System, crossed 1 lakh+ users",
   openTo: ["Full-stack roles", "React / React Native roles", "Remote international work"],
 };
 ```
 
-I'm a software developer with 4+ years of experience building full-stack JavaScript applications, from responsive web interfaces to mobile apps and the APIs and databases behind them. I focus on code that performs well in production and holds up once real users depend on it.
+I build **high-performance web and mobile applications** with a focus on clean architecture, responsive interfaces, and systems that hold up under real load. I care most about the gap between a prototype and a product that thousands of real people depend on every day.
 
 ---
 
-## Experience Highlights
+## Key Achievements
 
-- **Built NIPUN Odisha Support System**, an educational platform that has crossed **1 lakh+ users**, with real-time updates and an offline-capable React Native client.
-- **Designed and ran a web automation engine** with Puppeteer and Node.js that reduced manual operational work by **40+ hours per week**.
-- **Delivered full-stack features end to end:** UI, REST APIs, authentication and authorization, and MongoDB data models.
-- **Improved application performance** through query optimization and production support.
-- <!-- Add: current role, company, and dates -->
+| Achievement | Impact |
+|:--|:--|
+| 🏫 **NIPUN Odisha Support System** | Crossed **1 lakh+ users** on an educational platform with real-time updates |
+| ⚡ **Concurrency at scale** | Supported **50,000+ concurrent users** on Node.js microservices <!-- confirm figure --> |
+| ⚙️ **Enterprise Automation Engine** | Reduced operational overhead by **40+ hours per week** |
+| 📱 **Offline-capable mobile client** | React Native app that keeps working without a connection |
+| 🛠️ **Production support** | Owned deployment, performance tuning, and query optimization |
+
+---
+
+## What I Do
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+
+### 🌐 Frontend
+- **React** and **responsive UI/UX** with HTML5 and CSS3
+- Reusable component design
+- Mobile apps with **React Native**
+
+</td>
+    <td width="33%" valign="top">
+
+### ⚙️ Backend
+- **Node.js** and **Express.js** services
+- **REST APIs** and API integration
+- Authentication and authorization
+
+</td>
+    <td width="33%" valign="top">
+
+### 🗄️ Data & Performance
+- **MongoDB** and database design
+- **Query optimization**
+- Application performance tuning and production support
+
+</td>
+  </tr>
+</table>
+
+---
+
+## Featured Projects
+
+### NIPUN Odisha Support System
+
+> An educational support platform built for scale, and for users who don't always have a stable connection.
+
+**Stack:** Node.js · Express · React Native · WebSockets · MongoDB
+
+- Crossed **1 lakh+ users**
+- Real-time updates pushed over sockets
+- Offline-capable mobile client that syncs when the connection returns
+- <!-- Add: live link, screenshots, or case study -->
+
+### Enterprise Automation Engine
+
+> Replaced repetitive manual operations with automated, parallel data extraction and workflows.
+
+**Stack:** Puppeteer · Node.js · Worker Threads
+
+- Saves **40+ hours per week** of operational work
+- Large-scale data extraction, with worker threads for parallel processing
+- <!-- Add: repository link -->
+
+### <!-- Project 3: name -->
+<!-- One-line description · Stack · Link -->
+
+---
+
+## How I Work
+
+- **Architecture first.** I plan the boundaries (services, data, offline behavior) before building screens or endpoints.
+- **Performance is a requirement.** Query efficiency, caching, and real-time paths get planned early.
+- **Offline is a feature.** Mobile apps should keep working when the network doesn't.
+- **Automate the repetitive.** If a task is done by hand every week, it's a candidate for a script or workflow.
+- **Measure, then improve.** Real usage data decides what to optimize next.
 
 ---
 
@@ -63,37 +136,7 @@ I'm a software developer with 4+ years of experience building full-stack JavaScr
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,puppeteer" />
 
-Also: React Native & mobile application development · REST APIs · Authentication & authorization · API integration · Responsive UI/UX · Database design · Query optimization · Deployment & production support · Application performance optimization · Web automation
-
----
-
-## Featured Projects
-
-### NIPUN Odisha Support System
-An educational support platform for students and staff across Odisha.
-
-- **Scale:** 1 lakh+ users, with 50,000+ concurrent users at peak <!-- confirm the concurrency figure -->
-- **Features:** real-time updates over WebSockets, offline-capable React Native mobile client
-- **Stack:** Node.js microservices · React Native · WebSockets
-- <!-- Add: live link, screenshots, or case study -->
-
-### Enterprise Automation Engine
-A large-scale data extraction and workflow automation tool.
-
-- **Impact:** reduced operational overhead by 40+ hours per week
-- **Stack:** Puppeteer · Playwright · Node.js · Worker Threads
-- <!-- Add: repository link -->
-
-### <!-- Project 3: name -->
-<!-- One-line description · Stack · Link -->
-
----
-
-## Currently
-
-- 🔭 Exploring: <!-- a technology you are learning now -->
-- 🌱 Improving: <!-- a skill or area you are developing -->
-- 🤝 Looking for: Full-stack, React, or React Native roles, including remote international opportunities
+Also: React Native & mobile development · REST APIs · Authentication & authorization · API integration · Responsive UI/UX · Database design · Query optimization · Deployment & production support · Web automation
 
 ---
 
@@ -119,13 +162,29 @@ A large-scale data extraction and workflow automation tool.
 
 </div>
 
-<!-- If the cards above do not load, host your own copy (see the implementation guide) and replace the domain with yours. -->
+<!-- If the cards above do not load, host your own copy and replace the domain with yours. -->
+
+---
+
+## Writing & Talks
+
+<!-- Add 2–4 posts, case studies, or talks. Format: - [Title](link): one-line summary -->
+
+---
+
+## Currently
+
+- 🔭 Exploring: <!-- a technology you're learning now -->
+- 🌱 Improving: <!-- a skill or area you're developing -->
+- 🤝 Looking for: Full-stack, React, or React Native roles, including remote international work
 
 ---
 
 ## Contact
 
 <div align="center">
+
+Open to full-stack and React / React Native roles, including remote international opportunities.
 
 [![Email me](https://img.shields.io/badge/Email-swastikranjan4%40gmail.com-58A6FF?style=flat-square&logo=gmail&logoColor=0D1117)](mailto:swastikranjan4@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-58A6FF?style=flat-square&logo=linkedin&logoColor=0D1117)](https://linkedin.com/in/swastik-ranjan-giri-5b785a1a0)
